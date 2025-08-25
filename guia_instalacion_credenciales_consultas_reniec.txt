@@ -1,0 +1,23 @@
+*******************************************************************************************
+    ************* INDICACIONES ACCESO A CONSULTAS POR RENIEC POR WEB API ***************
+*******************************************************************************************
+
+- Paso 1: Primeramente debe habilitar la opción de archivos ocultos de su computadora y/o hosting para que los archivos ocultos del software 
+          se puedan visualizar.
+
+- Paso 2: Iremos a la sgte ruta: Sistema_MesaPartes/Vista/js/console_webapi.js.
+ 
+- Paso 3: Al abrir el archivo console_webapi, iremos a la linea 10 y 11.
+          En la linea 10 me pedira un EMAIL y en la linea 11 me pedira un password.
+          Tanto en la linea 10 como en la 11 debe colocar el correo que nos brindo a la hora de realizar la compra.
+	
+- Paso 4: Una vez haya realizado los pasos 1, 2 y 3 de guardar y actualice su navegador (F5), con preferencia
+          borre cache y actualice el navegador (F5), una vez echo todos los pasos ya deberia de estar el sistema habilitado 
+          para realizar consultas a reniec a traves de nuestra web api. 
+          Puede probar la búsqueda en el registro de tramites externos como en el registro de tramites interno.
+
+
+- Softnet Solutions PE
+- Contacto de referencia: +51 982 255 930
+  
+  
